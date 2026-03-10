@@ -1,0 +1,7 @@
+axios.post("url",{
+    Name:"Ranvijay",
+    Desg:"SME"
+})
+.then(res=>{
+    console.log(res.data)
+});

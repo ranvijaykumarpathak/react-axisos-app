@@ -1,0 +1,16 @@
+{
+
+"teams":
+[{
+    "id":1,
+    "Name":"Umesh",
+    "Desg":"Senior Developer"
+},
+{
+    "id":2,
+    "Name":"Anuradha",
+    "Desg":"Developer"
+}
+]
+}
+
